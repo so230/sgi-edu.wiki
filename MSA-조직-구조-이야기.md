@@ -42,6 +42,7 @@ MSA(Microservices Architecture)는 하나의 애플리케이션을 마이크로�
 
 전통적인 역할(기술) 기반의 구조와 MSA의 Cross Functional Team 비교
 
+
 MSA 조직의 경우, 서비스 특성에 맞는 인력 구성을 할 수 있고, 개발자들의 역할이 DB 및 인프라 등 넓은 영역까지 확장될 수 있습니다.
 
 ---
